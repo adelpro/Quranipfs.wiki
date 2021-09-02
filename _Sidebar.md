@@ -1,2 +1,2 @@
 ![QuranIPFS](https://www.quranipfs.com/images/256x256.png)
-# QuranIPFS
+# [www.quranipfs.com](www.quranipfs.com)
